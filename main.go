@@ -195,7 +195,7 @@ func (a *apiConfig) createUsers() http.Handler {
 		w.WriteHeader(http.StatusCreated)
 		w.Write(userJson)
 
-		log.Panicln("Successfully added a new user")
+		log.Println("Successfully added a new user")
 	})
 }
 
